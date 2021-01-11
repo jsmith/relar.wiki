@@ -7,7 +7,10 @@ I'm going to try my best to describe how to set this project on your own Firebas
 Want to run this on your own Firebase account? Check out our guide 🗂️  
 [↳ Firebase Setup](./firebase-setup)
 
-Confused how this all works? Check out the architecture 🏗️ 
+Is your Firebase project ready? Follow this guide to get the web/mobile apps running 🗂️  
+[↳ Getting Started](./getting-started)
+
+Confused how this all works? Check out the architecture 🏗️   
 [↳ Architecture](./architecture)
 
 Want to see what's in the pipeline? Check out our issues 🏎️  
