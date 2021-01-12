@@ -20,7 +20,13 @@ In the "Functions" tab, click "Upgrade project". If you haven't set up a google 
 
 # 5. App Configuration
 
-Click on the gear icon next to "Project Overview" > "Project settings". In the "General" tab, go down to the "Your apps" (it should say "There are no apps in your project") section and click on the web icon. Give your app a nickname and then click "Register app". Your web app configuration will show up on the next section. Copy these values and paste them in the `app/.env` file in the placeholders. Each property (e.g. `apiKey`) has a corresponding placeholder in the `.env` file (e.g. `SNOWPACK_PUBLIC_API_KEY`).
+This steps helps you configure your app using `.env` (powered by [@snowpack/plugin-dotenv](https://www.npmjs.com/package/@snowpack/plugin-dotenv)). 
+
+First, click on the gear icon next to "Project Overview" > "Project settings". In the "General" tab, go down to the "Your apps" (it should say "There are no apps in your project") section and click on the web icon. Give your app a nickname and then click "Register app". Your web app configuration will show up on the next section. Copy these values and paste them in the `app/.env` file in the placeholders. Each property (e.g. `apiKey`) has a corresponding placeholder in the `.env` file (e.g. `SNOWPACK_PUBLIC_API_KEY`).
+
+Additionally, `SNOWPACK_PUBLIC_BACKEND_URL` should be set to the backend URL for your `functions`. This URL should be formatted like this `https://<REGION>-<PROJECT_ID>.cloudfunctions.net` where `REGION` is the region you deployed your functions (see more details [here](https://firebase.google.com/docs/functions/http-events#invoke_an_http_function).
+
+Finally, if desired, `SNOWPACK_PUBLIC_SENTRY_DSN` can be set to your Sentry DSN that you configured in the [Getting Started](./getting-started) guide.
 
 # 6. Retrieving App ID
 
@@ -47,3 +53,17 @@ Now that you have `gsutil` installed and configured, you can deploy CORS configu
 ```
 gsutil cors set storage.json gs://<PROJECT_ID>.appspot.com
 ```
+
+# 7. Functions Configuration
+
+You'll need to set a few functions configuration options before it can run.
+
+```
+firebase functions:config:set --project PROJECT \
+  env.sendgrid_api_key="<SEND_GRID_API_KEY>" \
+  env.notification_email="<YOUR_EMAIL>" \
+  env.sentry_dsn="<SENTRY_DSN>"
+```
+
+> Both `notification_email` (your personal email address to notify you of new users or received feedback) and `sentry_dsn` are optional.
+
