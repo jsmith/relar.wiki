@@ -1,5 +1,3 @@
-# Tech
-
 This section will outline the important technologies that we use for development. A lot of links will be shared (e.g. to articles/documentation) that should be read or at least skimmed through if unfamiliar with the technology.
 
 # TypeScript
