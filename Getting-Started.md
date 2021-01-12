@@ -47,23 +47,6 @@ If you want to turn on [Sentry](https://sentry.io/), sign up for an account, cre
 # 6. Firebase Project Configuration
 At this point in the setup guide, you need to configure your app to point toward a Firebase project.  If you want to get access to Relar's staging environment for local development, you can email me at [jsmith@hey.com](mailto:jsmith@hey.com). Alternative, follow the [Firebase Setup](./firebase-setup) to configure your own project.
 
-Once you have the API key,
-
-# 7. Building
-
-To get things deployed, you'll have to build them first. Run the following set of commands to build the `functions`, `native-audio` and `app` folders.
-
-```
-# in native-audio/
-npm run build
-
-# in functions/
-npm run build
-
-# in app/
-npm run build:web-production
-```
-
 > Note that this builds the _web_ app for production. Another section below will detail how to build the mobile app.
 
 # 8. Firebase CLI Login
@@ -74,15 +57,3 @@ You'll have to login using the same Google account that you created your project
 npx firebase-tools login
 ```
 
-# 9. Deployment
-
-This is the last step, hooray!! Just run the `deploy` command with the correct project ID.
-
-```
-# <PROJECT_ID> should be replaced with the value you just copied
-npx firebase-tools deploy --project <PROJECT_ID>
-```
-
-If everything goes well, Relar should be running at `https://<PROJECT_ID>.web.app`.
-
-Even for local development, the web & mobile apps depend Firebase for authentication, data storage and media storage. If you want to help develop features and/or fix bugs, let me know and I can pass along the Firebase configuration. Alternatively, you can create your own Firebase project.
