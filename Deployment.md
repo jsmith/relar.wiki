@@ -1,6 +1,20 @@
 Want to deploy your app so you can access it on the web?? Read on 😸 
 
-# 1. Building
+## 1. Release Notes
+If you are releasing a new version of the app, edit `app/src/ReleaseNotes.tsx` to update users on what changed.
+
+## 2. Version Bumps
+There is a custom script to bump the `package.json` versions and mobile build numbers.
+
+```
+# Bump the versions
+node version.js versions VERSION
+
+# Or bump the versions *and* mobile build numbers
+node version.js versions-n-build VERSION
+```
+
+## 3. Building
 
 To get things deployed, you'll have to build them first. Run the following set of commands to build the `functions`, `native-audio` and `app` folders.
 
@@ -15,7 +29,7 @@ npm run build
 npm run build:web-production
 ```
 
-# 2. Deployment
+## 4. Deployment
 
 This is the last step, hooray!! Just run the `deploy` command with the correct project ID.
 
