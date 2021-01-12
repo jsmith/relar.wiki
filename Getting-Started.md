@@ -23,11 +23,7 @@ This runs `npm install` in the root the repository and the `app`, `functions` an
 
 > We install [`firebase-tools`](https://firebase.google.com/docs/cli) during this process. This Firebase CLI will be used in future steps so definitely check out the documentation.
 
-# 3. Firebase Project Configuration
-
-Click the hear icon again > "Project settings" and then select the "Service accounts" tab on the top. Next, make sure "Firebase Admin SDK" is selected and then click "Generate new private key" > "Generate Key". Store this file in the root of the repository as `serviceAccountKey.relar-production.json` or `serviceAccountKey.relar-staging.json`. You'll use this file later!
-
-### 8. Google Cloud CLI Installation
+# 3. Google Cloud CLI Installation
 
 Next, install the `gcloud` and the `gsutil` Google Cloud CLI utilities. You'll use these to configure Google Cloud Storage settings.
 
@@ -36,23 +32,15 @@ curl https://sdk.cloud.google.com | bash
 exec -l $SHELL
 ```
 
-This installs both `gcloud` _and_ `gsutil`. You'll have to login to this CLI utility as well (make sure to login to the same Google account).
+# 3. Firebase Project Configuration
 
-```
-gcloud init
-```
+
+
+
 
 > See the official gsutil installation documentation [here](https://cloud.google.com/sdk/docs/downloads-interactive).
 
-### 9. CORS
-
-Now that you have `gsutil` installed and configured, you can deploy CORS configuration to your storage bucket. First, add `https://<PROJECT_ID>.web.app` to the `origin` property in `storage.json` and remove any values that aren't needed. Next, deploy this configuration to your storage bucket.
-
-```
-gsutil cors set storage.json gs://<PROJECT_ID>.appspot.com
-```
-
-### 8. Sentry (Optional)
+# 8. Sentry (Optional)
 
 <!-- TODO remove .env and add dotenv support for functions -->
 
