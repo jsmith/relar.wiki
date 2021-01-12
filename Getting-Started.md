@@ -63,5 +63,6 @@ Once you've completed all of these steps, check out the development/deployment g
  
 [↳ Development](./development)  
 [↳ Deployment](./deployment)  
+[↳ Testing](./testing)  
 [↳ Tech](./tech)    
 [↳ Architecture](./architecture) 
