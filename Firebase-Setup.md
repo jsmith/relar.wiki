@@ -8,7 +8,7 @@ The first step is to create a new project in the Firebase console. Head to the [
 
 From the Firebase console, head to the "Authentication" tab (on the left) and then click "Get started". It should then take you to the "Sign-in method" tab. Click the "Email/password" row, turn on the first toggle (not the "Email link (passwordless sign-in)" toggle) and then click "Save".
 
-> Don't create any users now, there is a script that does this instead.
+> Don't create any users now, this should be done in the app itself.
 
 # 3. Firebase Cloud Firestore
 
