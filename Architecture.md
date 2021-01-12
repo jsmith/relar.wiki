@@ -1,4 +1,9 @@
-TODO more high level
+![Excalidraw Architecture Diagram](https://user-images.githubusercontent.com/18077531/104320459-bc9c2f00-54b8-11eb-8ca7-41c35ce686d3.png)
+
+> A very high level architecture diagram. Things are aren't 100% accurate and the true relationships are more complex. This simplified version should help you understand how data flows from users to the different Firebase services.
+
+## Offline First
+TODO
 
 ## Structure
 
