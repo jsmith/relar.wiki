@@ -18,4 +18,4 @@ Similar to development of the web app, if you get want to run the mobile app in 
 npm run dev:mobile
 ```
 
-> What about running the apps on iOS or Android? Simply open the `ios` or `android` folders in Xcode or Android Studio depending on which platform you'd like to develop. Next, with the `dev:mobile` command running, run the app like a normal mobile app. The web portion will actually hot reload like it would in a web browser!
+> What about running the apps on iOS or Android? Simply open the `ios` or `android` folders in Xcode or Android Studio respectively depending on which platform you'd like to develop. Next, with the `dev:mobile` command running, run the app like a normal mobile app. The web portion will actually hot reload like it would in a web browser!
