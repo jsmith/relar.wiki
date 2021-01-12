@@ -2,5 +2,7 @@
 [Getting Started](./getting-started)  
 [Firebase Setup](./firebase-setup)  
 [Deployment](./deployment)  
+[Development](./development)  
+[Testing](./testing)  
 [Architecture](./architecture)  
 [Tech](./tech)  
