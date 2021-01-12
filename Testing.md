@@ -11,8 +11,9 @@ firebase functions:config:get --project <PROJECT_ID> > .runtimeconfig.json
 
 > Make sure to use the project ID from your real firebase project and not your test project.
 
-Now, both the `app` and `functions` directories have their own test suite that uses [`esbuild-register`](https://github.com/egoist/esbuild-register) and [`uvu`](https://github.com/lukeed/uvu) to run the tests. In either of the directories, just run the `test` command to kick off the test suite.
+Both the `app` and `functions` directories have their own test suite that uses [`esbuild-register`](https://github.com/egoist/esbuild-register) and [`uvu`](https://github.com/lukeed/uvu) to run the tests. In either of the directories, you can now run the `test` command to kick off the test suite.
 
 ```
+# in functions/ or app/
 npm run test
 ```
