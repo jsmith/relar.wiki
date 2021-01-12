@@ -1,6 +1,6 @@
 Before you can start development, make sure to follow the [Getting Started](./getting-started) guide *and* the [Deployment](./deployment) guide (you can skip all optional steps in the deployment guide). These prerequisite steps are necessary since you need a Firebase project to interact with while doing local development.
 
-## Web App
+# Web App
 If all of the prerequisite steps have been completed, it's as easy as running a single command.
 
 ```
@@ -10,7 +10,7 @@ npm run dev:web
 
 This starts the `snowpack dev` command which includes `React` HMR.
 
-## Mobile App
+# Mobile App
 Similar to development of the web app, if you get want to run the mobile app in a web browser, it's as simple as running the `dev:mobile` command.
 
 ```
