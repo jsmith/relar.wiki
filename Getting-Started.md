@@ -19,9 +19,11 @@ You can install all dependencies in one go using the following command.
 npm run bootstrap
 ```
 
-This runs `npm install` in the root the repository and the `app`, `functions` and `native-audio` folders.
+This runs `npm install` in the root the repository and the `app`, `functions` and `native-audio` folders. It also symlinks `shared` to `app/shared`, `functions/shared` and `scripts/shared`.
 
-> We install [`firebase-tools`](https://firebase.google.com/docs/cli) during this process. This Firebase CLI will be used in future steps so definitely check out the documentation.
+> ⚠️⚠️⚠️ Are you using Windows? ⚠️⚠️⚠️ You will have issues with the symlinks I use to share code between packages. If this happens to you and you're stuck, feel free to file an issue.
+
+We install [`firebase-tools`](https://firebase.google.com/docs/cli) during this process. This Firebase CLI will be used in future steps so definitely check out the documentation.
 
 # 3. Google Cloud CLI Installation
 
@@ -32,38 +34,20 @@ curl https://sdk.cloud.google.com | bash
 exec -l $SHELL
 ```
 
-# 3. Firebase Project Configuration
-
-
-
-
-
 > See the official gsutil installation documentation [here](https://cloud.google.com/sdk/docs/downloads-interactive).
 
-# 8. Sentry (Optional)
+# 5. Sentry (Optional)
 
-<!-- TODO remove .env and add dotenv support for functions -->
+If you want to turn on [Sentry](https://sentry.io/), sign up for an account, create your own project and then retrieve your project's [DSN](https://docs.sentry.io/product/sentry-basics/dsn-explainer/) value. For now, just save this value :)
 
-If you want to turn on [Sentry](https://sentry.io/), replace the value of `SNOWPACK_PUBLIC_FIREBASE_DSN` in `app/.env` with your own [Sentry DSN](https://docs.sentry.io/product/sentry-basics/dsn-explainer/) value. This DSN will look something like `https://abcd1234@123abc.ingest.sentry.io/1234567`. If you don't want to turn on `Sentry` just yet, use an empty string instead.
+# 6. Send Grid
 
-### 9. SendGrid API Key
+[Send Grid](https://sendgrid.com) is an email service that Relar uses to send emails to users. You _will_ need an API key to get the sign up system to work. Here is some [documentation](https://sendgrid.com/docs/for-developers/sending-email/api-getting-started) that explains how to get an API key.
 
-[Send Grid](https://sendgrid.com) is an email service that Relar uses to send emails to users. You will need an API key to send out a few emails. Here is some [documentation](https://sendgrid.com/docs/for-developers/sending-email/api-getting-started) that explains how to get an API key.
+# 4. Firebase Project Configuration
+At this point in the setup guide, you need to configure your app to point toward a Firebase project.  If you want to get access to Relar's staging environment for local development, you can email me at [jsmith@hey.com](mailto:jsmith@hey.com). Alternative, follow the [Firebase Setup](./firebase-setup) to configure your own project.
 
 Once you have the API key,
-
-### 10. Functions Configuration
-
-You'll need to set a few functions configuration options before it can run.
-
-```
-firebase functions:config:set --project PROJECT \
-  env.sendgrid_api_key="<SEND_GRID_API_KEY>" \
-  env.notification_email="<YOUR_EMAIL>" \
-  env.sentry_dsn="<SENTRY_DSN>"
-```
-
-> Setting the `notification_email` is optional. This email will be used to notify you when a new user signs up or you receive feedback.
 
 ### 10. Building
 
