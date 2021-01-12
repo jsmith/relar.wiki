@@ -1,4 +1,4 @@
-Before you can start development, make sure to follow the [Getting Started](./getting-started) guide and the [Deployment](./deployment) guide (skip all optional steps). These prerequisite steps are necessary since you need a Firebase project to interact with while doing local development.
+Before you can start development, make sure to follow the [Getting Started](./getting-started) guide *and* the [Deployment](./deployment) guide (you can skip all optional steps in the deployment guide). These prerequisite steps are necessary since you need a Firebase project to interact with while doing local development.
 
 ## Web App
 If all of the prerequisite steps have been completed, it's as easy as running a single command.
