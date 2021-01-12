@@ -33,7 +33,7 @@ Finally, if desired, `SNOWPACK_PUBLIC_SENTRY_DSN` can be set to your Sentry DSN 
 In the firebase console, click the gear icon again > "Project settings" and then find your "Project ID". Copy this down since you'll need it for future steps :)
 
 # 7. gsutil Configuration
-This installs both `gcloud` _and_ `gsutil`. You'll have to login to this CLI utility as well (make sure to login to the same Google account). Once logged in, make sure to select the project you just created.
+Since you already have `gcloud` and `gsutil` installed, they just need to be configured. Once logged in, make sure to select the project you just created.
 
 ```
 gcloud init
@@ -41,7 +41,7 @@ gcloud init
 
 # 8. CORS
 
-Now that you have `gsutil` installed and configured, you can deploy CORS configuration to your storage bucket. First, add `https://<PROJECT_ID>.web.app` to the `origin` property in `storage.json` and remove any values that aren't needed. Next, deploy this configuration to your storage bucket.
+Now that you have `gsutil` configured, you can deploy the CORS configuration to your storage bucket. First, add `https://<PROJECT_ID>.web.app` to the `origin` property in `storage.json` and remove any values that aren't needed. Next, deploy this configuration to your storage bucket.
 
 ```
 gsutil cors set storage.json gs://<PROJECT_ID>.appspot.com
@@ -49,7 +49,7 @@ gsutil cors set storage.json gs://<PROJECT_ID>.appspot.com
 
 # 9. Functions Configuration
 
-You'll need to set a few functions configuration options before it can run.
+You'll need to set a few functions configuration options before functions can run.
 
 ```
 firebase functions:config:set --project PROJECT \
