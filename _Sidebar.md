@@ -1,5 +1,5 @@
 [Home](./)  
-[Getting Started](./architecture)  
+[Getting Started](./getting-started)  
 [Firebase Setup](./architecture)  
 [Architecture](./architecture)  
 [Tech](./tech)  
