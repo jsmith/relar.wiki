@@ -2,7 +2,8 @@ Welcome to the getting started guide. This app runs on [Firebase](https://fireba
 
 > Before starting, make sure you have this repository cloned locally 💻
 
-# 1. Node & npm
+# Quick Start
+## 1. Node & npm
 
 First, you'll have to make sure you have `node` v12 and `npm` installed correctly. If not installed, we recommend the following steps to getting them set up.
 
@@ -11,7 +12,7 @@ First, you'll have to make sure you have `node` v12 and `npm` installed correctl
 
 > Although these instructions use `npm`, `yarn` can also be used if desired.
 
-# 2. Dependency Installation
+## 2. Dependency Installation
 
 You can install all dependencies in one go using the following command.
 
@@ -25,7 +26,7 @@ This runs `npm install` in the root the repository and the `app`, `functions` an
 
 We install [`firebase-tools`](https://firebase.google.com/docs/cli) during this process. This Firebase CLI will be used in future steps so definitely check out the documentation.
 
-# 3. Google Cloud CLI Installation
+## 3. Google Cloud CLI Installation
 
 Next, install the `gcloud` and the `gsutil` Google Cloud CLI utilities. You'll use these to configure Google Cloud Storage settings.
 
@@ -36,20 +37,20 @@ exec -l $SHELL
 
 > See the official gsutil installation documentation [here](https://cloud.google.com/sdk/docs/downloads-interactive).
 
-# 4. Sentry (Optional)
+## 4. Sentry (Optional)
 
 If you want to turn on [Sentry](https://sentry.io/), sign up for an account, create your own project and then retrieve your project's [DSN](https://docs.sentry.io/product/sentry-basics/dsn-explainer/) value. For now, just save this value :)
 
-# 5. Send Grid
+## 5. Send Grid
 
 [Send Grid](https://sendgrid.com) is an email service that Relar uses to send emails to users. You _will_ need an API key to get the sign up system to work. Here is some [documentation](https://sendgrid.com/docs/for-developers/sending-email/api-getting-started) that explains how to get an API key.
 
-# 6. Firebase Project Configuration
+## 6. Firebase Project Configuration
 At this point in the setup guide, you need to configure your app to point toward a Firebase project.  If you want to get access to Relar's staging environment for local development, you can email me at [jsmith@hey.com](mailto:jsmith@hey.com). Alternative, follow the [Firebase Setup](./firebase-setup) to configure your own project.
 
 > Note that this builds the _web_ app for production. Another section below will detail how to build the mobile app.
 
-# 8. Firebase CLI Login
+## 7. Firebase CLI Login
 
 You'll have to login using the same Google account that you created your project under before you can deploy anything.
 
@@ -57,3 +58,10 @@ You'll have to login using the same Google account that you created your project
 npx firebase-tools login
 ```
 
+# Next Steps
+Once you've completed all of these steps, check out the development/deployment guides or read through the tech/architecture information pages.
+ 
+[↳ Development](./development)  
+[↳ Deployment](./deployment)  
+[↳ Tech](./tech)    
+[↳ Architecture](./architecture) 
