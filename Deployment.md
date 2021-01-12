@@ -29,6 +29,8 @@ npm run build
 npm run build:web-production
 ```
 
+> Note that this builds the _web_ app for production.
+
 ## 4. Deployment
 
 This is the last step, hooray!! Just run the `deploy` command with the correct project ID.
