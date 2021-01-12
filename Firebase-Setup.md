@@ -1,0 +1,1 @@
+These steps will get the project set up on [Firebase](https://firebase.google.com/). Once everything is set up, you'll be able to run the app locally and deploy it to your environment. There are a lot of steps but I don't think anything is too complex. If you get stuck or think I can improvements, please feel free to make an issue or pull request.
