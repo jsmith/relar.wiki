@@ -36,20 +36,20 @@ exec -l $SHELL
 
 > See the official gsutil installation documentation [here](https://cloud.google.com/sdk/docs/downloads-interactive).
 
-# 5. Sentry (Optional)
+# 4. Sentry (Optional)
 
 If you want to turn on [Sentry](https://sentry.io/), sign up for an account, create your own project and then retrieve your project's [DSN](https://docs.sentry.io/product/sentry-basics/dsn-explainer/) value. For now, just save this value :)
 
-# 6. Send Grid
+# 5. Send Grid
 
 [Send Grid](https://sendgrid.com) is an email service that Relar uses to send emails to users. You _will_ need an API key to get the sign up system to work. Here is some [documentation](https://sendgrid.com/docs/for-developers/sending-email/api-getting-started) that explains how to get an API key.
 
-# 4. Firebase Project Configuration
+# 6. Firebase Project Configuration
 At this point in the setup guide, you need to configure your app to point toward a Firebase project.  If you want to get access to Relar's staging environment for local development, you can email me at [jsmith@hey.com](mailto:jsmith@hey.com). Alternative, follow the [Firebase Setup](./firebase-setup) to configure your own project.
 
 Once you have the API key,
 
-### 10. Building
+# 7. Building
 
 To get things deployed, you'll have to build them first. Run the following set of commands to build the `functions`, `native-audio` and `app` folders.
 
@@ -66,7 +66,7 @@ npm run build:web-production
 
 > Note that this builds the _web_ app for production. Another section below will detail how to build the mobile app.
 
-### 11. Firebase CLI Login
+# 8. Firebase CLI Login
 
 You'll have to login using the same Google account that you created your project under before you can deploy anything.
 
@@ -74,7 +74,7 @@ You'll have to login using the same Google account that you created your project
 npx firebase-tools login
 ```
 
-### 12. Deployment
+# 9. Deployment
 
 This is the last step, hooray!! Just run the `deploy` command with the correct project ID.
 
