@@ -2,6 +2,8 @@ Welcome to the getting started guide. This app runs on [Firebase](https://fireba
 
 > Before starting, make sure you have this repository cloned locally 💻
 
+TODO info saying to email me to start conversation
+
 # Quick Start
 ## 1. Node & npm
 
