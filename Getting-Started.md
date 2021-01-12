@@ -1,8 +1,8 @@
 Welcome to the getting started guide. This app runs on [Firebase](https://firebase.google.com), a suite of software tools created by Google that work to help you quickly build web and mobile apps. Eventually, you'll have to configure a Firebase project but this page will just cover the basics.
 
-> Before starting, make sure you have this repository cloned locally 💻
+Before starting, make sure you have this repository cloned locally 💻
 
-TODO info saying to email me to start conversation
+> If you get stuck, feel free to create an issue or email me at [jsmith@hey.com](mailto:jsmith@hey.com). These instructions aren't simple and I definitely have some mistakes.
 
 # Quick Start
 ## 1. Node & npm
