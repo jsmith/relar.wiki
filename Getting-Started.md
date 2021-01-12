@@ -48,13 +48,11 @@ If you want to turn on [Sentry](https://sentry.io/), sign up for an account, cre
 [Send Grid](https://sendgrid.com) is an email service that Relar uses to send emails to users. You _will_ need an API key to get the sign up system to work. Here is some [documentation](https://sendgrid.com/docs/for-developers/sending-email/api-getting-started) that explains how to get an API key.
 
 ## 6. Firebase Project Configuration
-At this point in the setup guide, you need to configure your app to point toward a Firebase project.  If you want to get access to Relar's staging environment for local development, you can email me at [jsmith@hey.com](mailto:jsmith@hey.com). Alternative, follow the [Firebase Setup](./firebase-setup) to configure your own project.
-
-> Note that this builds the _web_ app for production. Another section below will detail how to build the mobile app.
+At this point in the setup guide, you need to configure your app to point to a Firebase project.  If you want to get access to Relar's staging environment for local development, you can email me at [jsmith@hey.com](mailto:jsmith@hey.com). Alternative, follow the [Firebase Setup](./firebase-setup) guide to configure your own project.
 
 ## 7. Firebase CLI Login
 
-You'll have to login using the same Google account that you created your project under before you can deploy anything.
+Before you can even start local development, you'll have to login to the Firebase CLI using the same Google account that you created your project.
 
 ```
 npx firebase-tools login
