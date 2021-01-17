@@ -52,7 +52,7 @@ gsutil cors set storage.json gs://<PROJECT_ID>.appspot.com
 You'll need to set a few functions configuration options before functions can run.
 
 ```
-firebase functions:config:set --project PROJECT \
+firebase functions:config:set --project <PROJECT_ID> \
   env.sendgrid_api_key="<SEND_GRID_API_KEY>" \
   env.notification_email="<YOUR_EMAIL>" \
   env.sentry_dsn="<SENTRY_DSN>"
