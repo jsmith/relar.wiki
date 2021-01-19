@@ -46,3 +46,6 @@ If everything goes well, Relar should be running at `https://<PROJECT_ID>.web.ap
 
 # 5. Tag & Push (Optional)
 Commit your changes once everything succeeds using the version as the commit message, tag the commit using the `v<VERSION>` pattern and then push everything.
+
+# 6. Release (Optional)
+Create a release on GitHub using the tag that you just pushed and copy over the release notes.
